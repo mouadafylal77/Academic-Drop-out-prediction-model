@@ -72,7 +72,6 @@ Le clustering sur les 10 variables sélectionnées met notamment en évidence un
 - `pandas`
 - `matplotlib`
 - `seaborn`
-- `scikit-learn`
 - `ucimlrepo` (optionnel si `data.csv` est présent à la racine)
 - `jupyter`
 
